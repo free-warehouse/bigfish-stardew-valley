@@ -4,9 +4,10 @@
 
 ## 下载
 
+- [最新正式版](https://github.com/free-warehouse/bigfish-stardew-valley/releases/latest)
 - [全部版本与后续更新（Releases）](https://github.com/free-warehouse/bigfish-stardew-valley/releases)
 
-请下载 `BigFish-R14d-P3-Windows.zip`，不要下载 GitHub 自动生成的 `Source code` 压缩包。
+请在最新正式版的 Assets 中下载大肥鱼 Windows 安装包，不要下载 GitHub 自动生成的 `Source code` 压缩包。
 
 ## 安装前准备
 
@@ -22,23 +23,19 @@
 2. 下载并解压 MOD 安装包，将其中的六个 MOD 文件夹复制到游戏目录下的 `Mods` 文件夹。
 3. 通过 SMAPI 启动游戏，在鹈鹕镇寻找大肥鱼。
 
-升级前请备份存档，勿在同一游戏目录保留大肥鱼 MOD 的多个版本。
+旧版玩家请先退出游戏、备份存档，再移出旧版大肥鱼的六个 MOD 文件夹，安装新版。无需新建存档。Beta 旧钱包金币一次性到账，旧可出售物品一次性进入出货箱。
 
 ## 主要功能
 
 - 初遇、日常对话、送礼与好感度互动
 - 晚餐邀请、同住、独立家人关系和可移动的小床
-- 独立钱包、农务与日常出行
+- 日常出行、农务、主动分享礼物与金币
 - 新增白米饭食物
 
-> 当前为测试版。已进行 Windows 单人实机验收；旧存档升级、多人模式及与其他 MOD 的组合尚未完整验证。
+> 正式版已完成 Windows 单人实机验收及 Beta 旧档升级测试；多人模式及全部第三方 MOD 组合尚未完整验证。
 
 ## 文件校验
 
-当前 GitHub 安装包的 SHA-256：
-
-```text
-7ec5eb326aba84d89166902722105a4712e56cde663a6db18b8d37382415a6d2
-```
+各版本安装包的 SHA-256 见对应 Releases 发行说明与 Assets。
 
 此处仅提供下载与安装说明，不包含 MOD 源代码。
