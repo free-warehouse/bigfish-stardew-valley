@@ -4,7 +4,6 @@
 
 ## 下载
 
-- **[下载 Windows 安装包（v0.1.0-beta.1 / P3）](https://github.com/free-warehouse/bigfish-stardew-valley/releases/download/v0.1.0-beta.1/BigFish-R14d-P3-Windows.zip)**
 - [当前版本说明](https://github.com/free-warehouse/bigfish-stardew-valley/releases/tag/v0.1.0-beta.1)
 - [全部版本与后续更新（Releases）](https://github.com/free-warehouse/bigfish-stardew-valley/releases)
 - [夸克网盘镜像（P3）](https://pan.quark.cn/s/a6991f43ce30)
